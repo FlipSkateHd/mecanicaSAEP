@@ -1,0 +1,13 @@
+# Lista de Requisitos de Infraestrutura:
+
+  * SGBD: PhpMyAdmin Versão 5.2.1
+  * Tipo de Servidor: MariaDB
+  * Versão do servidor: 10.4.32-MariaDB
+  * Sistema Operacional: Arch Linux x64
+  * Linguagem de Programação: PHP 8.2.12
+  
+  * Servidor Web:
+    - Apache/2.4.58 (Unix) OpenSSL/1.1.1w PHP/8.2.12 mod_perl/2.0.12 Perl/v5.34.1 
+
+
+  Feito por: Felipe Nogueira Gomes.

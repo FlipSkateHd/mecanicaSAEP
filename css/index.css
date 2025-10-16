@@ -1,0 +1,102 @@
+/* --- ESTILOS GERAIS --- */
+.frame {
+  background-color: #d9d9d9;
+  width: 100%;
+  min-height: 100vh;
+  /* Ocupa a altura inteira da tela */
+  display: flex;
+  /* Habilita o Flexbox para organizar o conteúdo */
+  flex-direction: column;
+  /* Organiza os itens em uma coluna (header, main) */
+  font-family: "Inter-Regular", Helvetica, sans-serif;
+}
+
+/* --- CABEÇALHO E NAVEGAÇÃO PRINCIPAL --- */
+.rectangle {
+  background-color: #5f9ea0;
+  padding: 2rem 0;
+  /* Espaçamento interno (vertical e horizontal) */
+  width: 100%;
+}
+
+.main-navigation {
+  display: flex;
+  /* Usa Flexbox para alinhar os links */
+  justify-content: center;
+  /* Centraliza os links horizontalmente */
+  align-items: center;
+  /* Centraliza os links verticalmente */
+  flex-wrap: wrap;
+  /* Permite que os links quebrem para a linha de baixo em telas pequenas */
+  gap: 2rem;
+  /* Espaço entre os links */
+}
+
+.main-navigation a {
+  color: #ffffff;
+  font-size: 2rem;
+  /* Tamanho da fonte mais flexível */
+  font-weight: 400;
+  text-shadow: 0px 4px 4px #00000040;
+  white-space: nowrap;
+  padding: 0.5rem 1rem;
+  text-decoration: none;
+}
+
+/* --- CONTEÚDO PRINCIPAL --- */
+main {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  /* Centraliza todo o conteúdo principal */
+  padding: 2rem;
+  text-align: center;
+}
+
+.main-title {
+  font-size: 2.25rem;
+  font-weight: 400;
+  color: #000000;
+  text-shadow: 0px 4px 4px #00000040;
+  margin-bottom: 2rem;
+  /* Espaço abaixo do título */
+}
+
+/* --- SEÇÃO DE ACESSO RÁPIDO --- */
+.quick-access-container {
+  background-color: #5f9ea0f7;
+  border-radius: 39px;
+  padding: 3rem;
+  width: 100%;
+  max-width: 1200px;
+  /* Largura máxima para não ficar muito largo em telas grandes */
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+  /* Sombra suave */
+}
+
+.quick-access-grid {
+  display: grid;
+  /* Usa CSS Grid para o layout em grade */
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  /* Cria colunas responsivas */
+  gap: 2rem;
+  /* Espaço entre os botões da grade */
+}
+
+.quick-access-grid a {
+  color: #ffffff;
+  font-size: 2rem;
+  font-weight: 400;
+  text-shadow: 0px 4px 4px #00000040;
+  padding: 2rem;
+  border-radius: 15px;
+  background-color: rgba(0, 0, 0, 0.1);
+  /* Um fundo leve para destacar */
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.quick-access-grid a:hover {
+  transform: translateY(-5px);
+  /* Efeito de levantar ao passar o mouse */
+  background-color: rgba(0, 0, 0, 0.2);
+}
